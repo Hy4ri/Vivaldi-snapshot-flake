@@ -1,14 +1,14 @@
 { callPackage, ... }@args:
 callPackage ./package.nix (args // {
   pname = "vivaldi-snapshot";
-  version = "8.4.4244.3";
+  version = "8.4.4250.3";
   channel = "snapshot";
   installDir = "vivaldi-snapshot";
   launcherName = "vivaldi-snapshot";
   binaryName = "vivaldi-snapshot";
   metaDescription = "Browser for our Friends, powerful and personal (Snapshot)";
   hashes = {
-    x86_64-linux = "sha256-8eJgsrnDraZJzJ9Bd3/oNRUUU208ZEkknqb9Gxa3RVU=";
-    aarch64-linux = "sha256-qRRXAof0UkgobQSejxiJ5zMTjXKlcb1jYjnB8AHORTI=";
+    x86_64-linux = "sha256-wNsxAgReLkj7qCzaImpZE9bVQ7pp1qdoBo30YYvjMqA=";
+    aarch64-linux = "sha256-gf2fWJ0xjU1ZGrzyo1GE7axdpxqOXrlqFBWQPr5B5+U=";
   };
 })

@@ -1,9 +1,9 @@
 # Vivaldi Flake
 
-[![Vivaldi Snapshot](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHy4ri%2Fvivaldi-snapshot-flake%2Fmain%2Fversion.json&query=%24.version&label=vivaldi-snapshot&color=ef3939&logo=vivaldi&link=https%3A%2F%2Fraw.githubusercontent.com%2FHy4ri%2Fvivaldi-snapshot-flake%2Fmain%2Fversion.json)](https://vivaldi.com/blog/desktop/a-minor-chromium-bump-and-more-fixes-desktop-snapshot-4244-3/)
+[![Vivaldi Snapshot](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHy4ri%2Fvivaldi-snapshot-flake%2Fmain%2Fversion.json&query=%24.version&label=vivaldi-snapshot&color=ef3939&logo=vivaldi&link=https%3A%2F%2Fraw.githubusercontent.com%2FHy4ri%2Fvivaldi-snapshot-flake%2Fmain%2Fversion.json)](https://vivaldi.com/blog/desktop/minor-chromium-bump-crash-fixes-and-other-improvements-desktop-snapshot-4250-3/)
 [![Snapshot Update Status](https://img.shields.io/github/actions/workflow/status/Hy4ri/vivaldi-snapshot-flake/update.yml?branch=main&label=snapshot-update)](https://github.com/Hy4ri/vivaldi-snapshot-flake/actions/workflows/update.yml)
 
-[![Vivaldi Stable](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHy4ri%2Fvivaldi-snapshot-flake%2Fmain%2Fversion-stable.json&query=%24.version&label=vivaldi-stable&color=ef3939&logo=vivaldi&link=https%3A%2F%2Fraw.githubusercontent.com%2FHy4ri%2Fvivaldi-snapshot-flake%2Fmain%2Fversion-stable.json)](https://vivaldi.com/blog/desktop/minor-update-five-8-3/)
+[![Vivaldi Stable](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHy4ri%2Fvivaldi-snapshot-flake%2Fmain%2Fversion-stable.json&query=%24.version&label=vivaldi-stable&color=ef3939&logo=vivaldi&link=https%3A%2F%2Fraw.githubusercontent.com%2FHy4ri%2Fvivaldi-snapshot-flake%2Fmain%2Fversion-stable.json)](https://vivaldi.com/blog/desktop/minor-update-six-8-3/)
 [![Stable Update Status](https://img.shields.io/github/actions/workflow/status/Hy4ri/vivaldi-snapshot-flake/update.yml?branch=main&label=stable-update)](https://github.com/Hy4ri/vivaldi-snapshot-flake/actions/workflows/update.yml)
 
 Run and install the [Vivaldi](https://vivaldi.com) browser on NixOS, Home Manager, or any Linux system with Nix.
